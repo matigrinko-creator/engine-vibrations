@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Диагностика дизельных двигателей</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Встроенные стили для иконок */
+        .icon {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            background-color: #f57c00;
+            margin-right: 10px;
+            position: relative;
+            vertical-align: middle;
+        }
+        
+        .icon.engine:before {
+            content: "";
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background-color: #333;
+            border-radius: 50%;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        
+        .icon.engine:after {
+            content: "";
+            position: absolute;
+            width: 14px;
+            height: 6px;
+            border: 2px solid #333;
+            border-radius: 2px;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        
+        .icon.arrow:before {
+            content: "▼";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: #333;
+            font-size: 12px;
+            transition: transform 0.3s;
+        }
+        
+        .icon.arrow.active:before {
+            transform: translate(-50%, -50%) rotate(180deg);
+        }
+        
+        .icon.gear:before {
+            content: "⚙";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Шапка сайта с названием работы -->
+        <header>
+            <div class="header-content">
+                <h1 class="thesis-title">
+                    <span class="icon engine"></span>
+                    Синтез обучающих данных вибрации на основе цифровой модели дизельного двигателя для повышения точности нейросетевой диагностики его дисбаланса
+                </h1>
+                <div class="title-english">
+                    <span class="icon gear"></span>
+                    Synthesis of vibration training data based on a digital diesel engine model to improve the accuracy of neural network diagnostics of its imbalance
+                </div>
+            </div>
+        </header>
+
+        <!-- Основное содержимое -->
+        <main>
+            <!-- Блок с изображением двигателя -->
+            <section class="engine-image">
+                <div class="image-container">
+                    <img src="dizelnyj-dvigatel.jpg" alt="Дизельный двигатель" class="engine-photo">
+                    <div class="image-caption">
+                        <span class="icon gear"></span>
+                        Пример дизельного двигателя
+                    </div>
+                </div>
+            </section>
+
+            <!-- Выпадающие блоки с информацией -->
+            <section class="content-sections">
+                <!-- Объект исследования -->
+                <div class="dropdown-section">
+                    <div class="dropdown-header" onclick="toggleDropdown('object')">
+                        <span class="icon arrow"></span>
+                        <h2>Объект исследования</h2>
+                    </div>
+                    <div class="dropdown-content" id="object">
+                        <div class="content-text">
+                            <p>Процесс формирования наборов данных вибрации для нейросетевых моделей вибродиагностики дизельных двигателей.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Предмет исследования -->
+                <div class="dropdown-section">
+                    <div class="dropdown-header" onclick="toggleDropdown('subject')">
+                        <span class="icon arrow"></span>
+                        <h2>Предмет исследования</h2>
+                    </div>
+                    <div class="dropdown-content" id="subject">
+                        <div class="content-text">
+                            <p>Метод синтеза вибрационных данных на основе цифровой модели дизельного двигателя.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Цель и задачи -->
+                <div class="dropdown-section">
+                    <div class="dropdown-header" onclick="toggleDropdown('goal')">
+                        <span class="icon arrow"></span>
+                        <h2>Цель и задачи</h2>
+                    </div>
+                    <div class="dropdown-content" id="goal">
+                        <div class="content-text">
+                            <p><strong>Цель исследования:</strong> построение компьютерной модели отдельных систем и узлов дизельного двигателя для моделирования рабочих процессов в нем. Созданная модель (цифровой двойник) дизельного двигателя будет использована для моделирования работы основных механизмов двигателей, определяющих дисбаланс вращающихся масс, включая разность масс кривошипно-шатунных групп двигателя.</p>
+                            
+                            <p><strong>Задачи исследования:</strong></p>
+                            <ul>
+                                <li>Разработка и обоснование физической модели основных систем и узлов дизельного двигателя, вносящих наиболее существенный вклад в общую вибрацию двигателя, возникающую в процессе работы двигателя на оборотной частоте вращения;</li>
+                                <li>Моделирование вибрации, связанной с дисбалансом вращающихся масс и разностью шатунно-поршневых групп, возникающей при работе двигателя;</li>
+                                <li>Верификация результатов численного моделирования путем оценки корреляции с фактическими измерениями вибрации двигателя в процессе стендовых испытаний (для справки – корреляция может быть оценена также и методами искусственных нейронных сетей);</li>
+                                <li>Проведение с помощью созданной компьютерной модели (цифрового двойника) «виртуальных испытаний» с целью формирования обучающих и тестовых наборов данных вибрации для обучения и проверки достоверности нейросетевых моделей диагностики состояния двигателя.</li>
+                            </ul>
+                            
+                            <div class="english-translation">
+                                
+                                <p><strong>Research Goal:</strong> to build a computer model of individual systems and components of a diesel engine to simulate its operational processes. The created model (digital twin) of the diesel engine will be used to simulate the operation of the main engine mechanisms that determine the imbalance of rotating masses, including the mass difference of the crank-link groups of the engine.</p>
+                                
+                                <p><strong>Research Tasks:</strong></p>
+                                <ul>
+                                    <li>Development and justification of a physical model of the main diesel engine systems and components that contribute most significantly to the overall engine vibration arising during operation at the crankshaft rotational frequency;</li>
+                                    <li>Modeling vibration associated with the imbalance of rotating masses and the difference in connecting rod-piston groups, occurring during engine operation;</li>
+                                    <li>Verification of numerical modeling results by assessing correlation with actual engine vibration measurements during bench tests (correlation can also be assessed using artificial neural network methods);</li>
+                                    <li>Conducting "virtual tests" using the created computer model (digital twin) to form vibration training and test datasets for training and verifying the reliability of neural network models for engine condition diagnostics.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Актуальность, новизна и значимость -->
+                <div class="dropdown-section">
+                    <div class="dropdown-header" onclick="toggleDropdown('relevance')">
+                        <span class="icon arrow"></span>
+                        <h2>Актуальность, научная новизна и практическая значимость</h2>
+                    </div>
+                    <div class="dropdown-content" id="relevance">
+                        <div class="content-text">
+                            <p>Вибрация машин является природной реакцией на реально действующие возбуждающие силы, возникающие в результате сгорания топлива в цилиндрах двигателя внутреннего сгорания. Актуальность применения методов вибродиагностики для таких сложных машин как двигатели внутреннего сгорания обусловлена сложным составом элементов, связей, рабочих процессов и разнообразием (разбросом) исходных геометрических параметров, многообразием статистических состояний, которые определяют динамическое состояние механизмов и придают каждому экземпляру двигателя индивидуальные свойства.</p>
+                            
+                            <p>При этом идентификация каждого экземпляра с помощью таких статистических параметров как зазоры в сопрягаемых деталях механизмов, получаемых с помощью обмеров деталей, в том числе степень износа деталей и определение отказов существенно ограничена. В тоже время в вибрационном сигнале содержится вся объективная информация об изменении всех компонент, которые определяют техническое состояние механизмов и систем в реальном времени.</p>
+                            
+                            <p>Использование технологий искусственного интеллекта (ИИ), таких как нейросетевые (НС) модели, для анализа сигналов вибрации таких сложных машин как двигатели внутреннего сгорания (ДВС), позволяет автоматизировать процесс анализа и сделать этот анализ точнее, чем традиционные методы. В этом и состоит актуальность решения проблемы анализа вибрации для процессов производства ДВС.</p>
+                            
+                            <p>Для целого класса дизельных двигателей высокой мощности (1-10 и более МВт), применяемых в качестве силовых установок мощных машин (например, карьерных самосвалов), судовых силовых установок или аварийных дизель-генераторных установок на электростанциях, в том числе АЭС, требуется решение задачи непрерывного мониторинга их состояния, то есть определения текущего и прогнозирование будущего состояния в процессе их эксплуатации.</p>
+                            
+                            <p>Эффективное решение задачи непрерывного мониторинга позволяет сократить время простоя связанного с выполнением профилактических и ремонтных работ и обеспечить долгий жизненный цикл для этого типа дизелей. Актуальной решения данной задачи также не вызывает сомнений.</p>
+                            
+                            <p><strong>Научная новизна</strong> заключается в использовании цифрового двойника дизельного двигателя для формирования наборов данных вибрации для нейросетевых моделей вибродиагностики, что является новым подходом к диагностике дизельных двигателей.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Методическая основа -->
+                <div class="dropdown-section">
+                    <div class="dropdown-header" onclick="toggleDropdown('methodology')">
+                        <span class="icon arrow"></span>
+                        <h2>Методическая основа</h2>
+                    </div>
+                    <div class="dropdown-content" id="methodology">
+                        <div class="content-text">
+                            <p>В качестве методической основы создания компьютерной модели узлов, агрегатов и систем при декомпозиции исходной конструкции двигателя для последующего расчетного восстановления его рабочих характеристик, анализа процессов в нем, модификации конструкции будет использован специализированный пакет программных продуктов ANSYS, являющийся мощным средством для проведения подобного рода расчетов.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Информация об авторе -->
+        <footer>
+            <div class="author-info">
+                <div class="author-content">
+                    <h2>Выполнил:</h2>
+                    <p>магистрант 1 курса группы 2</p>
+                    <p>специальность «Механика и математическое моделирование»</p>
+                    <p class="author-name">Гринько М.</p>
+                </div>
+                <div class="footer-note">
+                    <p>Механико-математический факультет БГУ</p>
+                    <p>Кафедра механики и математического моделирования</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Функция для открытия/закрытия выпадающих блоков
+        function toggleDropdown(id) {
+            const content = document.getElementById(id);
+            const arrow = content.previousElementSibling.querySelector('.icon.arrow');
+            
+            if (content.style.maxHeight) {
+                // Закрываем блок
+                content.style.maxHeight = null;
+                arrow.classList.remove('active');
+            } else {
+                // Открываем блок
+                content.style.maxHeight = content.scrollHeight + "px";
+                arrow.classList.add('active');
+            }
+        }
+        
+        // Открываем первый блок по умолчанию
+        window.onload = function() {
+            // Открываем блок "Цель и задачи" по умолчанию
+            toggleDropdown('goal');
+        };
+    </script>
+</body>
+</html>

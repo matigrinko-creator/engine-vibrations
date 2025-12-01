@@ -1,0 +1,319 @@
+/* Основные стили для сайта магистерской диссертации */
+
+/* Сброс стандартных отступов */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Основные стили для всего документа */
+body {
+    font-family: 'Arial', 'Helvetica', sans-serif;
+    line-height: 1.6;
+    color: #e0e0e0;
+    background: linear-gradient(135deg, #2a2a2a 0%, #1a1a1a 100%);
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Контейнер для ограничения ширины содержимого */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: rgba(30, 30, 30, 0.9);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border: 1px solid #333;
+}
+
+/* Стили для шапки */
+header {
+    background-color: #1e1e1e;
+    padding: 30px;
+    border-bottom: 2px solid #333;
+    position: relative;
+}
+
+.header-content {
+    position: relative;
+}
+
+.thesis-title {
+    color: #ffffff;
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    line-height: 1.4;
+    border-left: 4px solid #f57c00;
+    padding-left: 15px;
+}
+
+.title-english {
+    color: #9e9e9e;
+    font-size: 16px;
+    font-style: italic;
+    line-height: 1.5;
+    padding: 15px;
+    background-color: rgba(245, 124, 0, 0.1);
+    border-radius: 4px;
+    border-left: 3px solid #9e9e9e;
+}
+
+/* Стили для изображения двигателя */
+.engine-image {
+    padding: 30px;
+    background-color: #252525;
+    text-align: center;
+}
+
+.image-container {
+    max-width: 512px;
+    margin: 0 auto;
+    border: 2px solid #444;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.4);
+    background-color: #1a1a1a;
+}
+
+.engine-photo {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-bottom: 2px solid #444;
+}
+
+.image-caption {
+    padding: 15px;
+    background-color: #2a2a2a;
+    color: #cccccc;
+    font-size: 16px;
+    border-top: 1px solid #333;
+}
+
+.image-caption .icon {
+    margin-right: 8px;
+}
+
+/* Стили для выпадающих разделов */
+.content-sections {
+    padding: 20px 30px;
+}
+
+.dropdown-section {
+    margin-bottom: 15px;
+    border: 1px solid #333;
+    border-radius: 6px;
+    overflow: hidden;
+    background-color: #1e1e1e;
+    transition: all 0.3s ease;
+}
+
+.dropdown-section:hover {
+    border-color: #444;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+.dropdown-header {
+    padding: 20px;
+    background-color: #252525;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.dropdown-header:hover {
+    background-color: #2a2a2a;
+}
+
+.dropdown-header h2 {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.dropdown-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-out;
+    background-color: #1a1a1a;
+}
+
+.content-text {
+    padding: 25px;
+}
+
+.content-text p {
+    margin-bottom: 15px;
+    color: #cccccc;
+    line-height: 1.6;
+}
+
+.content-text ul {
+    margin-left: 25px;
+    margin-bottom: 20px;
+}
+
+.content-text li {
+    margin-bottom: 10px;
+    color: #cccccc;
+    line-height: 1.5;
+}
+
+.content-text strong {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.english-translation {
+    margin-top: 25px;
+    padding: 20px;
+    background-color: rgba(245, 124, 0, 0.05);
+    border-left: 3px solid #f57c00;
+    border-radius: 0 4px 4px 0;
+}
+
+.english-translation h3 {
+    color: #f57c00;
+    margin-bottom: 15px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.english-translation p, .english-translation li {
+    color: #b0b0b0;
+}
+
+/* Стили для информации об авторе */
+footer {
+    background-color: #1e1e1e;
+    padding: 30px;
+    border-top: 2px solid #333;
+}
+
+.author-info {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.author-content {
+    flex: 1;
+    min-width: 300px;
+    padding-right: 20px;
+}
+
+.author-content h2 {
+    color: #ffffff;
+    font-size: 20px;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.author-content p {
+    color: #cccccc;
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.author-name {
+    color: #f57c00 !important;
+    font-size: 18px !important;
+    font-weight: 600;
+    margin-top: 10px !important;
+}
+
+.footer-note {
+    flex: 1;
+    min-width: 300px;
+    text-align: right;
+    padding-left: 20px;
+    border-left: 1px solid #333;
+}
+
+.footer-note p {
+    color: #9e9e9e;
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+/* Адаптивность для мобильных устройств */
+@media (max-width: 768px) {
+    body {
+        padding: 10px;
+    }
+    
+    .container {
+        border-radius: 4px;
+    }
+    
+    header {
+        padding: 20px;
+    }
+    
+    .thesis-title {
+        font-size: 18px;
+    }
+    
+    .title-english {
+        font-size: 14px;
+    }
+    
+    .engine-image {
+        padding: 15px;
+    }
+    
+    .image-container {
+        max-width: 100%;
+    }
+    
+    .image-caption {
+        font-size: 14px;
+        padding: 12px;
+    }
+    
+    .content-sections {
+        padding: 15px;
+    }
+    
+    .dropdown-header {
+        padding: 15px;
+    }
+    
+    .dropdown-header h2 {
+        font-size: 16px;
+    }
+    
+    .content-text {
+        padding: 15px;
+    }
+    
+    footer {
+        padding: 20px;
+    }
+    
+    .author-info {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .author-content {
+        padding-right: 0;
+        margin-bottom: 20px;
+        min-width: 100%;
+    }
+    
+    .footer-note {
+        padding-left: 0;
+        border-left: none;
+        border-top: 1px solid #333;
+        padding-top: 20px;
+        text-align: center;
+        min-width: 100%;
+    }
+}
